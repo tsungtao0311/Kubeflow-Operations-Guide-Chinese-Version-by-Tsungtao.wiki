@@ -40,6 +40,7 @@ AI并没有生命，也没有自我意识，由于媒体的过度解读，导致
 > * Hadoop  
 > * Key-Value Stories  
 > * Spark  
+一些其他的因素让Infra管理更加复杂化。在开源软件接受度逐渐提升的今天，如果处理本地资源管理与混合了云上基础设施的维护这样的工作。于此同时，多平台多租户让架构的安全问题也日益现象。最终，我们也看到了对特殊硬件的需求比较突出，比如GPU和TPU。  
 
 ### Identifying Next-Generation infrastructure (NGI) Core Principles  
 2018我们看到主要的几个Cloud厂商已经将K8作为Infra的一部分对外提供服务了。    
