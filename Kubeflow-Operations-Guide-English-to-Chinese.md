@@ -13,4 +13,14 @@ kubeflow起初只是以一种基础的方式提供机器学习框架能够在K8�
 开一下机器学习、深度学习和人工智能AI的关系如下  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/2353f9a5-8b90-48e6-a207-92b04dabd57c)
 更多关于机器学习的历史这里就不做详细翻译了，感兴趣的读者可以自己阅读原文资料。  
-
+目前日益增长的需求促使不同的技术汇聚到data lake数据湖的分析处理上，不论是本地的处理，基于云环境的，还是其他的环境资源。目前机器学习主要的面临的问题：  
+> * 数据专家们更喜欢在自己的集群上，采用特定的工具和软件包进行工作  
+> * 这些工具或方法通常在互操作上存在兼容和扩展性问题  
+> * 数据专家也同样需要协同企业外部资源、数据以及模型一同工作  
+> * 在大规模的组织体系中，基于Python的工具，往往由于不同Python环境管理问题引发不必要的问题  
+> * 大多数时候数据专家希望构建容器，来实现工具和环境的可迁移性和可维护性，易用性。  
+以上的种种原因，将导致维护一个平台去兼容不同的软件组件比以往更加困难。  
+### It's Harder Than Ever to Run Enterprise Infrastructure  
+Kubernetes已经逐渐开始管理本地，云上，混合云上的workload了。  
+### Identifying Next-Generation infrastructure (NGI) Core Principles  
+2018我们看到主要的几个Cloud厂商已经将K8作为Infra的一部分对外提供服务了。    
