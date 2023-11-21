@@ -41,6 +41,13 @@ AI并没有生命，也没有自我意识，由于媒体的过度解读，导致
 > * Key-Value Stories  
 > * Spark  
 一些其他的因素让Infra管理更加复杂化。在开源软件接受度逐渐提升的今天，如果处理本地资源管理与混合了云上基础设施的维护这样的工作。于此同时，多平台多租户让架构的安全问题也日益现象。最终，我们也看到了对特殊硬件的需求比较突出，比如GPU和TPU。  
-
+> * 本地部署，云端部署，混合部署变得更加流行  
+> * 主流的云厂商也逐渐将自己的业务云化  
+> * Docker逐渐成为容器的代名词  
+> * 许多企业逐渐意识到Kubernetes一套强有力的容器调度平台  
+Kubernetes是对底层Infra的一种统一抽象，可以让运行在其上的业务尽可能小的感知底层平台的差异，这样就保证了云业务的可移植性和底层无关性。  
 ### Identifying Next-Generation infrastructure (NGI) Core Principles  
-2018我们看到主要的几个Cloud厂商已经将K8作为Infra的一部分对外提供服务了。    
+在云架构的时代，大的云厂商的表现和意象影响着其他企业的架构发展趋势。在2018年，我们已经可以看到大的云厂商开始了Kubernetes的落地：  
+> * Google kubernetes Engine (GKE)  
+> * Amazon Elastic Kubernetes Service (EKS)  
+> * Azure Kubernetes Service (AKS)  
