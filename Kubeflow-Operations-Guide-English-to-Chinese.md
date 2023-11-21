@@ -51,3 +51,6 @@ Kubernetes是对底层Infra的一种统一抽象，可以让运行在其上的�
 > * Google kubernetes Engine (GKE)  
 > * Amazon Elastic Kubernetes Service (EKS)  
 > * Azure Kubernetes Service (AKS)  
+三大云厂商推动了Kubernetes的发展和壮大，加速了kubernetes和kubeflow的应用。除此之外，容器的自动化管理和维护也是数据专家们想要实现的目标。  
+同时，团队也需要平衡多租户的访问存储、计算资源的权限等问题，也需要一个灵活的方法去定制化机器学习应用，比如模型化、模型的部署等其他工作。  
+### Kubernetes for Production Application Deployment  
