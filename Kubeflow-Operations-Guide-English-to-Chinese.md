@@ -106,3 +106,7 @@ kubeflow设计用于操作机器学习工作流，就如上图所示的。两个
 > * workflow工作流的调度和metadata的管理  
 > * 集中式的监控和日志管理  
 > * 结构化模型的迁移，安全可扩展  
+kubeflow不仅可以运行Tensorflow开发的模型，还可以支持其他很多框架模型。  
+在kubeflow的概念中，job可以是Jupyter Notebook程序，也可以是其他类型的Python 脚本将它们有序的通过pipeline 串联起来成的Job。同时也可以是封装到POD中的Python脚本。我们可以使用notebook CLI的方式，或者pipeline的方式构建我们的机器学习workflow job或是一系列的job去创建机器学习模型。  
+对于任何一种workflows, 我们将通过Kubeflow管理底层的Infra level的资源，而不是去直接调用Kubernetes原生的API。Kubeflow是介于user和kubernetes之间的一层抽象，让用户更加方便的使用底层k8管理的资源去操作自己的多租户可扩展的机器学习平台。  
+### Origin of Kubeflow  
