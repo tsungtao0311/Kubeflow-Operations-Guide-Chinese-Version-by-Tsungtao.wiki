@@ -129,3 +129,5 @@ kubeflow不仅可以运行Tensorflow开发的模型，还可以支持其他很�
 > * Central UI  
 之后的时间里，它依旧在更新迭代完善。  
 ## Common Kubeflow Use Cases  
+这章我们将介绍一些典型的kubeflow应用场景  
+### Running Notebooks on GPUs  
