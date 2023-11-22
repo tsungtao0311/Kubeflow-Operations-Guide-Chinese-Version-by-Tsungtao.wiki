@@ -131,3 +131,16 @@ kubeflow不仅可以运行Tensorflow开发的模型，还可以支持其他很�
 ## Common Kubeflow Use Cases  
 这章我们将介绍一些典型的kubeflow应用场景  
 ### Running Notebooks on GPUs  
+远程使用kubeflow Jupyter notebook平台的体验与本地部署使用jupyter是很相似的。  
+#### Advantages of notebooks on GPUs  
+首先我们会问，为什么要使用kubeflow的远程jupyter notebook平台。我们知道机器学习是十分耗计算资源的。GPU已经成为机器学习计算的标准硬件资源。许多笔记本没有GPU，因此用户需要寻找适当的环境运行调试自己的模型。一般情况下，用户需要的环境需要包括：  
+> * Jupyter Notebook  
+> * Python Code  
+> * Docker容器环境  
+一般用户会安装集成以上环境到自己的电脑，但是大公司往往还要考虑一下因素：  
+> * 安全  
+> * 数据访问  
+> * 驱动管理  
+> * 模型集成  
+自建的本地开发环境往往不符合大公司的管理策略。为了满足双方的需求，kubeflow就应运而生了。这套框架集成了‘Active Directory’和‘kerberos’。同时提供GPU计算资源和大规模的存储对象阵列和存储服务。  
+### Shared Multitenant Machine Learning Environment  
