@@ -144,3 +144,7 @@ kubeflow不仅可以运行Tensorflow开发的模型，还可以支持其他很�
 > * 模型集成  
 自建的本地开发环境往往不符合大公司的管理策略。为了满足双方的需求，kubeflow就应运而生了。这套框架集成了‘Active Directory’和‘kerberos’。同时提供GPU计算资源和大规模的存储对象阵列和存储服务。  
 ### Shared Multitenant Machine Learning Environment  
+在多租户共享相同硬件资源场景下，采用kubeflow是比较好的方案。  
+每个数据专家的模型的workflow和数据都可能具有独立性，彼此没有任何依赖关系。那么在相同的底层硬件资源上，将每个workflow、数据进行适当的彼此隔离，那么我们就需要kubeflow这样的系统。在这种场景下，kubernetes使用kubeflow去跟踪哪部分code代码，被谁执行，运行在哪个机器上，使用了哪个GPU这些信息。kubernetes也会追踪哪些job在等待队列中，一旦有Job完成，将调度下一个等待队列中的Job这样的工作。  
+多租户系统让devops团队工作变得简单，因为系统会帮助我们处理很多复杂的问题。DevOps团队更多的关注在Kubernetes集群的管理和Kubeflow应用的操作上。在此基础上，数据专家可以更加灵活的访问他们需要的资源，能够更快速的构建模型。  
+### Building a Transfer Learning Pipeline  
