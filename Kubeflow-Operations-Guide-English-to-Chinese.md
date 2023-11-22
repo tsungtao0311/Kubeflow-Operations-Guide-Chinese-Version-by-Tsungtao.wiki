@@ -64,3 +64,15 @@ Docker和kuberenetes流行的主要原因是它们很好的解决了应用基础
     以及自包含运行环境，快速部署、高可扩展性、可迁移性等特性。  
 Docker用于管理容器镜像和内部的容器。K8是用于调度封装了容器的POD，两个并不冲突。Docker提供了标准的容器打包、发布应用的标准。Kubernetes类似Mesos/Docker Swarm，关注于容器的调度与编排。  
 在Kuberenetes的支持下，应用可以借助其功能实现横向以及纵向的Scale in/out,以及Scale up/down。  
+同时，Kuberenetes也是为机器学习准备的一份礼物，它已经可以支持GPU、CPU的资源调度了，未来很快也会支持FPGA。如下我们看一下是如何支持GPU的  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/a5ad4844-949a-4677-b151-4342a7ce838e)
+  
+在上图我们可以看到，容器应用需要通过驱动与底层资源进行交互，所以我们有时会发现，能在本地笔记本上运行的代码，却不能运行在远端Google Cloud上的原因。  
+**Why don't we just plug all the needed drivers into our containers?**  
+> > 首先要知道驱动是工作的OS的内核层。容器只是采用namespace进行隔离的进程，如果将驱动放到容器中，势必会对OS内核有所影响，容器需要更高的系统权限才能实现某些功能。  
+> > 换句话说，如果让容器能够与底层各种硬件协同工作，需要封装很多驱动，那么就降低了容器的轻量级的设计初衷。而且容器安装的驱动需要足够多，才能适配所有的底层硬件，同时容器还需要特权才能与硬件交互。  
+> > 在容器的设计思路中，让底层的OS内核去管理维护它自己的硬件才是合理的。  
+kubernetes有多种Controller控制器，比如Btach Jobs、Deployment 等，可以满足用户大多数的应用开发需求。作为资源的管理系统，我们通过它可以得到：  
+> * 统一的调配管理能力  
+> * Job的相互隔离  
+> * 高可靠性保证的架构  
