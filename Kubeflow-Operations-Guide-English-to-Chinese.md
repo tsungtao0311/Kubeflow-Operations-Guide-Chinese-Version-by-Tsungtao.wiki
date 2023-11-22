@@ -95,3 +95,14 @@ Kubeflow被设计为在Kubernetes上运行机器学习任务的工具，理由�
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/ebd81a77-c349-4f71-8789-3462c925e80e)
   
 kubeflow设计用于操作机器学习工作流，就如上图所示的。两个主要的提供的两个系统，1）notebook系统，2）Kubeflow pipeline。  
+### What Problems Does Kubeflow Solve？  
+简单来说，kubeflow 想基于Kubernetes简化部署机器学习workflow。问题是直接使用K8 API对于数据专家来说不太方便。  
+将Python机器学习模型封装到容器中是很多人开始生产环境交付的开始。与之同时，越来越多的机器学习应用已经部署运行在K8平台上。这也是为什么出现kubeflow平台工具的一个简单原因。一般来说机器学习系统都是比较复杂的，有许多脚本组件组成，如果采用原生的K8 API实现的话，也需要开发更多的工作流组件去适配K8平台。  
+我们希望数据专家更多的关注在开发、训练、部署模型上去，减少不必要的与Kubernetes平台API交互的过程。这就是kubeflow需要解决的问题：  
+> * 更快的一致性部署  
+> * 更好的控制端口和组件访问，让系统跟安全  
+> * 节省Cost，控制超配资源  
+> * 防止任务在结束时不能重新分配，从而节省Cost  
+> * workflow工作流的调度和metadata的管理  
+> * 集中式的监控和日志管理  
+> * 结构化模型的迁移，安全可扩展  
