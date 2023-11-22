@@ -110,3 +110,22 @@ kubeflow不仅可以运行Tensorflow开发的模型，还可以支持其他很�
 在kubeflow的概念中，job可以是Jupyter Notebook程序，也可以是其他类型的Python 脚本将它们有序的通过pipeline 串联起来成的Job。同时也可以是封装到POD中的Python脚本。我们可以使用notebook CLI的方式，或者pipeline的方式构建我们的机器学习workflow job或是一系列的job去创建机器学习模型。  
 对于任何一种workflows, 我们将通过Kubeflow管理底层的Infra level的资源，而不是去直接调用Kubernetes原生的API。Kubeflow是介于user和kubernetes之间的一层抽象，让用户更加方便的使用底层k8管理的资源去操作自己的多租户可扩展的机器学习平台。  
 ### Origin of Kubeflow  
+2016年，Google宣布Cloud Machine Learning在GCP上的诞生。Cloud ML使用GKE，是如今Kubeflow的前身。2017年kubeCon正式宣布Kubeflow初始版。它包括：  
+> * JupyterHub  
+> * TFjob v1alpha1  
+> * TFServing  
+> * GPUs working on Kubernetes  
+2018年0.1版问世：  
+> * JupyterHub  
+> * TFJob with distributed training support  
+> * TFServing  
+> * Argo  
+> * Seldon Core  
+> * Ambassador  
+> * Better Kubernetes support  
+2018秋0.2版：  
+> * TFJob v1alpha2  
+> * PyTorch and Caffe operators  
+> * Central UI  
+之后的时间里，它依旧在更新迭代完善。  
+## Common Kubeflow Use Cases  
