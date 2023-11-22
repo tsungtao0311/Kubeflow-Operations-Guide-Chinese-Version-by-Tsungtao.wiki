@@ -90,4 +90,8 @@ Kubeflow被设计为在Kubernetes上运行机器学习任务的工具，理由�
 > * 想使用‘jupyter notebook’管理机器学习的训练任务  
 > * 想使用不在本地的一些硬件资源进行训练，比如GPU本机没有的情况下  
 > * 从不同的库中合并机器学习代码  
-
+最后一个理由的案例，我们有时会合并TensorFlow/agents去产生训练强化学习模型的数据集。通过kubeflow就可以创建连接两个任务的workflow工作流pipeline。  
+因为有了机器学习平台，就可以实现“lab and the factory” 工作模式，我们可以无缝的从Lab开发模式转换到Factory模式（简单说，就是在Lab开发的模型，可以快速部署到验证环境上进行评估验证，在从验证测试的结果调参数后，有回到Lab开发环境进行训练），如下所示：  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/ebd81a77-c349-4f71-8789-3462c925e80e)
+  
+kubeflow设计用于操作机器学习工作流，就如上图所示的。两个主要的提供的两个系统，1）notebook系统，2）Kubeflow pipeline。  
