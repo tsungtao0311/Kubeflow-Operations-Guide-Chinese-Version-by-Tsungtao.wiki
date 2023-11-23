@@ -184,3 +184,17 @@ Kubeflow的逻辑组件：
 它们之间的关系如图  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/a059ffe7-e18f-4cac-a4b0-41242f2199a9)
   
+这些组件协同工作为运行的机器学习Jobs提供可扩展的、安全的的平台系统。  
+### Machine Learning Tools  
+Kubeflow支持很多机器学习框架。理论上，Kubernetes对容器内的应用框架，和执行细节是无感的。但是Kubeflow让Kuberentes了解每个机器学习执行库的需求，比如是要求在多个kubernetes节点上并行训练，还是要求在特定的节点GPU上运行。  
+当下kubeflow支持的训练框架如下：  
+> * Tensorflow  
+> * XGBoost  
+> * Keras  
+> * scikit-learn  
+> * PyTorch  
+> * MXNet  
+> * MPI  
+> * Chainer  
+之后我们会简单介绍它们的使用：  
+#### TensorFlow training and TFJob   
