@@ -172,4 +172,15 @@ Team将pipeline迁移到kubeflow上的原因主要是：
 首先遇到的问题是，更新模型的版本，那么我们需要同时更新很多机器上的模型文件，同时还需要确定具体哪些应用的模型是需要更新的。  
 其次类似，如果想回滚模型的版本也会遇到上文类似的问题。之后我们看看在使用kubeflow的情况下，是如何解决以上的问题的。  
 #### Advantages of deploying models to production on Kubeflow  
-
+采用kubeflow之后，能够得到的主要的优势是，我们可以对待model文件像对待数据库表一样，但更新或回滚了Model文件的版本时，应用这个模型文件的所有client客户端都会统一的得到更新的结果。  
+#### Team alignment for model deployment  
+模型服务器模式让DevOps team更加容易的维护模型。应用管理Team在使用模型上也更加方便便捷，采用RestAPI的方式便可以轻松使用模型推理。  
+采用Kubeflow这种工作模式，数据科研团队在训练出合适的模型后，模型的部署和维护都交由DevOps Team去负责，这样就提高了不同Team直接的合作和工作效率。  
+## Components of kubeflow  
+Kubeflow的逻辑组件：  
+> * ML tools  
+> * Application and scaffolding  
+> * Platform/cloud  
+它们之间的关系如图  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/a059ffe7-e18f-4cac-a4b0-41242f2199a9)
+  
