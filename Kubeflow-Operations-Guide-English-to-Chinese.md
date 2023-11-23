@@ -198,3 +198,12 @@ Kubeflow支持很多机器学习框架。理论上，Kubernetes对容器内的�
 > * Chainer  
 之后我们会简单介绍它们的使用：  
 #### TensorFlow training and TFJob   
+Tensorflow是Kubeflow首先支持的机器学习开发库。TFJob是一个自定义的Kubeflow组件，其包含一个CRD和一个of-operator controller控制器。TFJob CRD使得Kubernetes能够执行分布式Tensorflow Jobs。TFJob controller（tf-operator）是Kubeflow中支持应用程序和框架的一部分，用于在Kubernetes上支持机器学习库。  
+#### Keras  
+kubeflow也支持Keras,,以下是集中基础用法：  
+> * 作为CRD，以单进程Job的形式运行  
+> * 作为CRD，以GPU单进程的Job运行  
+> * 以TFJob的形式，在单worker工作节点上执行  
+> * 以TFJob的形式，在分布式的worker上执行  
+> * 在CPU或GPU上一jupyter notebook执行  
+> * 以kubeflow pipeline Job的形式执行  
