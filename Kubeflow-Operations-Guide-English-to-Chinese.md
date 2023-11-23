@@ -230,3 +230,5 @@ Ob在kuberentes上运行起来，下面就将介绍如何在kubernetes上以Job�
 #### Kubeflow UI  
 kubeflow UI是操作和管理Kubeflow平台的中台，如下  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/aaaebbf0-b1b2-410b-a9ba-d5f3f6ed4bc7)
+  
+从Kubeflow UI可以可视化的执行诸如创建Pipelines、通过Katib运行超参数调优任务，以及创建Jupyter Notebook servers等工作。  
