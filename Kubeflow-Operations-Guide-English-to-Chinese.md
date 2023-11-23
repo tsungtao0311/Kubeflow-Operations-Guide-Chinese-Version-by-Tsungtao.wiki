@@ -235,3 +235,6 @@ kubeflow UI是操作和管理Kubeflow平台的中台，如下
 #### Jupyter Notebooks  
 Jupyter Notebook作为Kubeflow平台的核心组件包含在其内的。notebook 是当前在机器学习领域比较流行的工具之一，以Web网页的形式集成了很多富文本元素，并且支持多种编程语言。该工具将note与编程开发紧密结合，在开发Code的过程中可以方便的嵌入文档信息，这样不仅能产生良好的文档交流体验，而且便于其他用户运行我们之前的Code。  
 #### Jupyter Notebook Integration with Kubeflow  
+Kubeflow应用的部署包含了对Jupyter Notebook创建和操作的集成。集成Jupyter Notebook的好处：  
+> * 与Kubeflow其他组件可以很好的集成交互，比如在授权认证和访问权限方面  
+> * 可以在不同用户间共享notebooks  
