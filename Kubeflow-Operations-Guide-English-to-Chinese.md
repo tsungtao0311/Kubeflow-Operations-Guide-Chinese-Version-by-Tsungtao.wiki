@@ -207,3 +207,26 @@ kubeflow也支持Keras,,以下是集中基础用法：
 > * 以TFJob的形式，在分布式的worker上执行  
 > * 在CPU或GPU上一jupyter notebook执行  
 > * 以kubeflow pipeline Job的形式执行  
+通常情况下，User只想知道怎样快速的让J
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/6cb8040b-eaaa-45c8-9d68-7ea3c8712971)
+Ob在kuberentes上运行起来，下面就将介绍如何在kubernetes上以Job的形式运行Keras job。如下  
+  
+运行上面的Yaml配置，Kuberentes将从容器仓库拉取相应的容器镜像，之后容器将以POD的形式在kubernetes上运行。  
+上面我们忽略了使用Kubeflow的方式，直接以keras脚本以POD的形式直接在kuberenetes运行。尽管我们也能运行起来达到目的，但是却失去了kubeflow能够提供的workflow 编排功能和metadata采集能力，这也是kubeflow的优势所在。  
+### Applications and Scaffolding  
+在众多的限制和目标的情况下管理机器学习框架是一件很困难的事情。然而，Kubeflow为我们提供许多子应用和框架组件来支持机器学习workflow。  
+从用户的角度来看，底层的一些scaffolding框架组件包括：  
+> * Machine Learning framework operators  
+> * Metadata  
+> * PyTorch Serving  
+> * Seldon Core  
+> * TensorFlow Serving  
+> * Istio  
+> * Argo  
+> * Promethus  
+> * Spartakus  
+上面许多组件都不会被用户直接使用，但是却是kubeflow的核心功能组件。比如Istio，通过对网络endpoint和资源访问控制的功能，支持对kubeflow分布式微服务架构的操作。Argo为kubeflow提供了持续的集成与部署功能。Promethus提供了对Kubeflow中系统的监控功能，同时支持对过去event事件的查询。  
+下面的部分将进一步了解其他一些kubeflow的关键应用和组件。  
+#### Kubeflow UI  
+kubeflow UI是操作和管理Kubeflow平台的中台，如下  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/aaaebbf0-b1b2-410b-a9ba-d5f3f6ed4bc7)
