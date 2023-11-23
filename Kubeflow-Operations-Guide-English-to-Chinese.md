@@ -232,3 +232,6 @@ kubeflow UI是操作和管理Kubeflow平台的中台，如下
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/aaaebbf0-b1b2-410b-a9ba-d5f3f6ed4bc7)
   
 从Kubeflow UI可以可视化的执行诸如创建Pipelines、通过Katib运行超参数调优任务，以及创建Jupyter Notebook servers等工作。  
+#### Jupyter Notebooks  
+Jupyter Notebook作为Kubeflow平台的核心组件包含在其内的。notebook 是当前在机器学习领域比较流行的工具之一，以Web网页的形式集成了很多富文本元素，并且支持多种编程语言。该工具将note与编程开发紧密结合，在开发Code的过程中可以方便的嵌入文档信息，这样不仅能产生良好的文档交流体验，而且便于其他用户运行我们之前的Code。  
+#### Jupyter Notebook Integration with Kubeflow  
