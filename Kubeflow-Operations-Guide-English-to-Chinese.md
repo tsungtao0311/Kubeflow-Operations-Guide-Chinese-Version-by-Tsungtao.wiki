@@ -249,4 +249,7 @@ Kubeflow应用的部署包含了对Jupyter Notebook创建和操作的集成。�
 超参数调优涉及到超参数的搜索空间以及在搜索空间中找到最优解集，以便之后为训练机器学习模型提供帮助。一般情况下，需要数据专家对超参数进行各种组合之后训练模型，目的是找到最优模型参数组合。  
 在kubeflow实现超参数搜索的工具是Katib。Katib原来是Google内部的一个叫Vizier的工具，用来探知机器学习框架的不可知性。它允许我们在大量超参数上进心测试评估。目前，Katib也已经支持随机搜索空间，网格搜索，还有其他算法。  
 #### Pipelines  
-Kubeflow Pipelines使我们可以构建机器学习workflow，同时在Kuberenetes上以容器的形式把机器学习workflow以一个逻辑单元部署在kubeflow上。
+Kubeflow Pipelines使我们可以构建机器学习workflow，同时在Kuberenetes上以容器的形式把机器学习workflow以一个逻辑单元部署在kubeflow上。  
+机器学习通常并不是单一的Python脚本或Jupyter Notebook Job。  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/d6d8f573-38f1-46a9-b661-d0350e565a70)
+  
