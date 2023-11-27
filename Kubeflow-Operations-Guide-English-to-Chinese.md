@@ -257,3 +257,8 @@ Kubeflow Pipelines使我们可以构建机器学习workflow，同时在Kuberenet
 kubeflow pipeline简化了以上提到的各种sub-pipeline在Kubernetes上的编排任务。因此它是机器学习Team能够reconfig和deploy复杂的机器学习Pipeline，加速模型的构建。  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/124ff690-6132-4f12-ab19-e5b3c6bee7fb)
   
+#### Basic Kubeflow Pipeline Concepts  
+Kubeflow pipeline是一个有向无环图。Pipeline包括必要的输入数据，以及序列上上一个组件的输入与下一个组件的接口数据的定义。  
+Pipeline组件被定义为一个Docker镜像，镜像包含用户代码以及运行需要的必要软件依赖。以下案例我们来看一下：  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/2d74f3ec-e3fb-4001-b15f-b1b40875c765)
+  
