@@ -262,3 +262,10 @@ Kubeflow pipeline是一个有向无环图。Pipeline包括必要的输入数据�
 Pipeline组件被定义为一个Docker镜像，镜像包含用户代码以及运行需要的必要软件依赖。以下案例我们来看一下：  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/2d74f3ec-e3fb-4001-b15f-b1b40875c765)
   
+如果我们在Pipeline UI中看一下这个流程图，你将看到：  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/0654f07c-3b2f-4478-8093-a9f1900a7118)
+  
+Kubeflow Pipeline UI允许我们进一步定义在每次运行时的输入参数。Pipeline的保存结果包含Confusion Matrix（混淆矩阵）和Receiver operating charactoeristics ROC曲线。  
+每一次运行pipleline,都将产生和保存metadata和artifacts数据。metadata数据保存在MySQL数据库，artifacts数据保存在MiniIO服务器或云存储系统上。MiniIO和MySQL的后端存储都是kubernetes PV。  
+metadata数据允许kubeflow去跟踪特定的流程和Job。artifact数据可以让我们调查独立的Job运行的性能。  
+### Machine Learning Model Inference Serving with KFServing  
