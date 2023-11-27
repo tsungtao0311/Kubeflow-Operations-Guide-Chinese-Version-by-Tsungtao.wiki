@@ -269,3 +269,4 @@ Kubeflow Pipeline UI允许我们进一步定义在每次运行时的输入参数
 每一次运行pipleline,都将产生和保存metadata和artifacts数据。metadata数据保存在MySQL数据库，artifacts数据保存在MiniIO服务器或云存储系统上。MiniIO和MySQL的后端存储都是kubernetes PV。  
 metadata数据允许kubeflow去跟踪特定的流程和Job。artifact数据可以让我们调查独立的Job运行的性能。  
 ### Machine Learning Model Inference Serving with KFServing  
+一旦模型构建完成，需要将其注入到应用程序中使用。Kubeflow提供了多种方法来实现这一目的。方案包括：  
