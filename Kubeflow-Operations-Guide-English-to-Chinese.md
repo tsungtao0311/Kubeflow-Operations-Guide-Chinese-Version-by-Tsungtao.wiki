@@ -238,3 +238,6 @@ Jupyter Notebook作为Kubeflow平台的核心组件包含在其内的。notebook
 Kubeflow应用的部署包含了对Jupyter Notebook创建和操作的集成。集成Jupyter Notebook的好处：  
 > * 与Kubeflow其他组件可以很好的集成交互，比如在授权认证和访问权限方面  
 > * 可以在不同用户间共享notebooks  
+#### Operators for machine learning framework  
+每个被Kubeflow所支持的机器学习框架都有自己的controller控制器。比如TFJob CRD可以让Kubernetes能够执行分布式Tensorflow Jobs。同时TFJob controller控制器（tf-opertor）也是能让Kuberentes使用机器学习相关库的基础应用框架的一部分。  
+#### Metadata and artifacts  
