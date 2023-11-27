@@ -253,3 +253,7 @@ Kubeflow Pipelines使我们可以构建机器学习workflow，同时在Kuberenet
 机器学习通常并不是单一的Python脚本或Jupyter Notebook Job。  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/d6d8f573-38f1-46a9-b661-d0350e565a70)
   
+在机器学习系统实践中，许多图中方框的功能都是一些sub-workflow。简单来说，数据采集和特征工程都可以是独立的sub-workflow由不同的Team通过不同的pipeline来实现。又如，模型评估是另一个组件，我们经常在训练结束后所要执行的任务。  
+kubeflow pipeline简化了以上提到的各种sub-pipeline在Kubernetes上的编排任务。因此它是机器学习Team能够reconfig和deploy复杂的机器学习Pipeline，加速模型的构建。  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/124ff690-6132-4f12-ab19-e5b3c6bee7fb)
+  
