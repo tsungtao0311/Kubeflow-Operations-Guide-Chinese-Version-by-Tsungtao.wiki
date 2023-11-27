@@ -241,3 +241,6 @@ Kubeflow应用的部署包含了对Jupyter Notebook创建和操作的集成。�
 #### Operators for machine learning framework  
 每个被Kubeflow所支持的机器学习框架都有自己的controller控制器。比如TFJob CRD可以让Kubernetes能够执行分布式Tensorflow Jobs。同时TFJob controller控制器（tf-opertor）也是能让Kuberentes使用机器学习相关库的基础应用框架的一部分。  
 #### Metadata and artifacts  
+该组件通过采集存储workflow产生的metadata数据，来跟踪管理ML工作流。这些metadata数据包括：excutions执行信息、models模型信息、datasets数据集、和其他相关信息。更多知识将在chapter-2中介绍  
+该部分功能运行后，kubeflow-metadata API endpoint提供获取采集数据的查询功能。如下  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/a56d0310-f53e-42b6-869e-3dcd87636742)
