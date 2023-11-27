@@ -245,3 +245,6 @@ Kubeflow应用的部署包含了对Jupyter Notebook创建和操作的集成。�
 该部分功能运行后，kubeflow-metadata API endpoint提供获取采集数据的查询功能。如下  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/a56d0310-f53e-42b6-869e-3dcd87636742)
   
+#### hyperparameter tuning  
+超参数调优涉及到超参数的搜索空间以及在搜索空间中找到最优解集，以便之后为训练机器学习模型提供帮助。一般情况下，需要数据专家对超参数进行各种组合之后训练模型，目的是找到最优模型参数组合。  
+在kubeflow实现超参数搜索的工具是Katib。Katib原来是Google内部的一个叫Vizier的工具，用来探知机器学习框架的不可知性。它允许我们在大量超参数上进心测试评估。目前，Katib也已经支持随机搜索空间，网格搜索，还有其他算法。
