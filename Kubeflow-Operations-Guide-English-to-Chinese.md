@@ -270,3 +270,8 @@ Kubeflow Pipeline UI允许我们进一步定义在每次运行时的输入参数
 metadata数据允许kubeflow去跟踪特定的流程和Job。artifact数据可以让我们调查独立的Job运行的性能。  
 ### Machine Learning Model Inference Serving with KFServing  
 一旦模型构建完成，需要将其注入到应用程序中使用。Kubeflow提供了多种方法来实现这一目的。方案包括：  
+> * KFServing  
+> * Seldon Core Serving  
+> * Nvidia Triton Inference Serving  
+> * TensorFlow Serving  
+> * TensorFlow Batch Prediction  
