@@ -298,3 +298,7 @@ TBD
 TBD  
   
 # CHAPTER - 2 Kubeflow Architecture and Best Practices  
+本章将介绍kubeflow的最佳实践，包括kubeflow在特定平台上的安装，在KFServing上部署模型。以此来更好的理解整个系统。  
+## Kubeflow Architecture Overview  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/2b64b649-9690-4fa7-accb-e952f21741a8)
+  
