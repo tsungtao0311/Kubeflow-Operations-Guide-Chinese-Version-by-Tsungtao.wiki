@@ -304,3 +304,4 @@ TBD
   
 从以上图中可以看到Kubeflow的整体架构。图中展示了User用户通过Kubeflow CLI或kubectl工具从请求kubeflow组件到操作kubeflow系统的流程。  
 我们通过机器学习workflow创建的Job或Job序列去构建机器学习Model，而workflow本身是由kubeflow来建立的。一个Job的定义，我们认为是一系列pipeline Connected Jobs中的一个，或是单一Jupyter Notebook或是单一Python Script。一个Job也可以是运行在POD容器中的一个Python脚本。  
+一些组件并没有在这里列出来，但是也会被Kubeflow底层所使用，比如Istio、Argo、Promethus等。Istio用来保证在kubeflow不同组件间提供网络endpoint的RBAC，以及交互的security。Argo为kubeflow提供CICD的类似功能。Promethus提供组件的监控，以及event事件的查询功能。  
