@@ -337,3 +337,5 @@ kubeflow pipeline 每次运行都保存metadata和artifacts数据。从pipeline�
 ### Artifact Storage  
 artifacts指的是pipeline packages、view试图、large-scale Metrics（时间序列）。存储到Artifact storage的artifact数据与metadata有所不同，会被存储到MinIO或Cloud存储中。  
 ### Istio Operations in Kubeflow  
+Istio是kubeflow的基础功能的一部分，实现服务到服务之间的交互安全，采用了高级别的认证授权机制。  
+同时kubeflow也在policy layer规则策略层采用Istio，用于支持quotas配额和访问控制。Istio也为automatic logs、metrics、和网络流量跟踪，提供ingress和egress。  
