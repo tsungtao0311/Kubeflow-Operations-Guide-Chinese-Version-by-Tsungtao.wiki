@@ -5,7 +5,7 @@ Welcome to the Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao wiki!
 Kubeflow是一种K8原生的开源软件平台，用于开发、调度、部署、运行可扩展的、跨主机可移植性良好的机器学习模型。它同时也是基于Google内部的机器学习pipelines打造的云原生平台。Goole这个下项目初衷是让ML workflow在K8平台上的部署任务更加简单，加强可移植性和扩展性。  
 本书将介绍ML的企业级演进，架构的变化，以及Kubeflow是如何满足现代企业应用需求的。  
 随着ML市场的增长，K8 adoption的需求变化，在多云和混合云上管理Kubeflow也将成为主流和被重点讨论的方向。随着业务的增长，workflow必将从本地小规模资源需求部署开始，逐渐迁移到云上，如果想构建于K8平台的机器学习工具，那么Kubeflow就是我们很好的着手点，让我们开始吧。  
-## Machine Learning on Kubernetes  
+## Machine Learning on Kubernetes 
 kubeflow起初只是以一种基础的方式提供机器学习框架能够在K8上运行的方法。Kubernetes能够快速的成为Infrastructure管理层的两个主要的驱动力是，K8本身良好的迭代开发，同时被企业级的机器学习技术领域所接受。  
 下面我们简单的了解一下机器学习产业的发展历程：  
 ### The Evolution of Machine Learning in Enterprise  
@@ -278,4 +278,6 @@ metadata数据允许kubeflow去跟踪特定的流程和Job。artifact数据可�
 以上不同的选项支持不同的机器学习库，每个库都有它们自己的特征集。每个库都有一个Docke Image镜像可以以Kubernetes Resource的形式运行在kuberenetes上，之后就可以加载相应的框架库支持的模型了。  
 KFServing的设计思想是，model serving可以使用标准的操作在不同的框架下工作。对Model Serving系统的需求是，能够较为方便的运行在已有的Kuberenetes和Istio系统栈上，能够提供模型的可解释性，推理图操作，和其他模型的管理功能。  
 KFServing核心价值：  
-> * 
+> * 以统一的数据平面和预构建模型服务器来在不同组织间提供模型的标准化  
+> * 单一方式部署、监控推理服务/服务器，能够扩展推理工作负载  
+> * 能够显著提高数据专家部署产品级模型的效率  
