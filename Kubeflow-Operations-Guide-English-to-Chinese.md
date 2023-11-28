@@ -277,3 +277,5 @@ metadata数据允许kubeflow去跟踪特定的流程和Job。artifact数据可�
 > * TensorFlow Batch Prediction  
 以上不同的选项支持不同的机器学习库，每个库都有它们自己的特征集。每个库都有一个Docke Image镜像可以以Kubernetes Resource的形式运行在kuberenetes上，之后就可以加载相应的框架库支持的模型了。  
 KFServing的设计思想是，model serving可以使用标准的操作在不同的框架下工作。对Model Serving系统的需求是，能够较为方便的运行在已有的Kuberenetes和Istio系统栈上，能够提供模型的可解释性，推理图操作，和其他模型的管理功能。  
+KFServing核心价值：  
+> * 
