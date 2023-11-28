@@ -285,3 +285,14 @@ KFServing核心价值：
 一般情况下，特定推理服务器会有一些跟特定框架相关的Features。  
 许多Teams，可能会使用多种不同的机器学习框架，这就需要有更多的灵活性让不同框架模型都能够适配于模型推理系统架构。在这种情况下，就需要考虑使用类似KFServing或Seldon COre这样的组件了。  
 ### Platforms and Clouds  
+Kubeflow可以部署在任何可以运行Kubernetes的地方，比如公有云，本地Kubernetes集群，甚至是单节点Kubernetes集群。  
+#### Public Clouds  
+TBD  
+#### Managed kubernetes in the cloud  
+TBD  
+#### On-Premise  
+在On-premise上部署kubeflow与在公有云上是需要根据具体需求具体分析的。因为on-premise集群的使用不按使用时间计费，但是本地资源扩容是个收到限制的。之后本书将对比不同场景下需要使用on-premise还是On-cloud。  
+#### Local  
+这种就是在桌面电脑或单击服务器上，采用baremetal或VM的方式部署运行kubeflow,目的是进行简单的开发，验证和评估。一般典型的场景是，kubernetes采用minikube来部署，之后在部署kubeflow,一般12G内存，4CPU资源分配给minikube就够了，这是最小化验证环境的速度解决方案。  
+## Summary  
+TBD
