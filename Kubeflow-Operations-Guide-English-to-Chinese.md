@@ -325,3 +325,15 @@ kubeflow会利用底层的kuberentesAPI 完成容器的编排功能。kubeflow�
 **Notebooks**  
 > 通过notebooks组件，可以创建一个notebook服务器用来运行notebooks。在同一个notebook服务器上，可以同时运行不同code的notebook。  
 ### Machine Learning Metadata Service  
+在kubeflow上的机器学习workflow/Job的metadata都会被采集存储到Metadata Service中。metadata service的后端是MySQL数据库。  
+保存的metadata数据允许kubeflow跟踪特定的实验过程和Jobs，而artifacts可以让我们能够了解performance的信息。  
+kubeflow中，meatadata信息包括：  
+> * Executions  
+> * Models  
+> * Datasets  
+单独来说，在kubeflow中，artifacts指的是pipeline packages、view试图、large-scale Metrics。  
+kubeflow UI允许我们在每次运行Job时，可以定义不同的input。同时输出包含confusiton matrix(混淆矩阵)和ROC曲线图。  
+kubeflow pipeline 每次运行都保存metadata和artifacts数据。从pipeline来的metadata都是被保存到kubeflow 机器学习Metadata Service。  
+### Artifact Storage  
+artifacts指的是pipeline packages、view试图、large-scale Metrics（时间序列）。存储到Artifact storage的artifact数据与metadata有所不同，会被存储到MinIO或Cloud存储中。  
+### Istio Operations in Kubeflow  
