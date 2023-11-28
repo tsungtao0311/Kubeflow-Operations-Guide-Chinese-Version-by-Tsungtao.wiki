@@ -309,3 +309,6 @@ Kubeflow是由服务网格中多个独立的组件构成的，提供全面的机
 操作kubeflow集群的基础是对资源的访问控制。kubeflow构建在kubernetes和Istio的安全基础框架之上，如下图：  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/445716f7-d13b-4270-bd70-a5ef035b98ae)
   
+### Kubeflow and Kubernetes  
+第一章中，我们了解到kubeflow架构如何解决在机器学习平台层面不使用kubernetes API来解决问题。kubeflow架构和组件在kubernetes之上与管理交互的Istio一起协同工作去操作kubeflow系统。  
+开源kubeflow项目中会附带一些安装脚本，将用于在特定云厂商环境上创建一套新的Kubernetes集群。其他的场景下，安装脚本仅仅将Kubeflow部署于已有的Kubernetes集群上。一些场景下，Kubeflow 允许kubernetes资源的动态分配（GCP、GPU Pools）。大多数On-premise环境上，Kubernetes的worker数量会是固定的非动态的。  
