@@ -295,4 +295,6 @@ TBD
 #### Local  
 这种就是在桌面电脑或单击服务器上，采用baremetal或VM的方式部署运行kubeflow,目的是进行简单的开发，验证和评估。一般典型的场景是，kubernetes采用minikube来部署，之后在部署kubeflow,一般12G内存，4CPU资源分配给minikube就够了，这是最小化验证环境的速度解决方案。  
 ## Summary  
-TBD
+TBD  
+  
+# CHAPTER - 2 Kubeflow Architecture and Best Practices  
