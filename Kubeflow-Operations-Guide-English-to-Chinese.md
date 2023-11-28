@@ -302,3 +302,4 @@ TBD
 ## Kubeflow Architecture Overview  
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/2b64b649-9690-4fa7-accb-e952f21741a8)
   
+从以上图中可以看到Kubeflow的整体架构。图中展示了User用户通过Kubeflow CLI或kubectl工具从请求kubeflow组件到操作kubeflow系统的流程。  
