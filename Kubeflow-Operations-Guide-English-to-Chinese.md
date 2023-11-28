@@ -303,3 +303,4 @@ TBD
 ![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/2b64b649-9690-4fa7-accb-e952f21741a8)
   
 从以上图中可以看到Kubeflow的整体架构。图中展示了User用户通过Kubeflow CLI或kubectl工具从请求kubeflow组件到操作kubeflow系统的流程。  
+我们通过机器学习workflow创建的Job或Job序列去构建机器学习Model，而workflow本身是由kubeflow来建立的。一个Job的定义，我们认为是一系列pipeline Connected Jobs中的一个，或是单一Jupyter Notebook或是单一Python Script。
