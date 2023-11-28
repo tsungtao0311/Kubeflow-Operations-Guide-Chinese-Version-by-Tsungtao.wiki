@@ -297,6 +297,9 @@ TBD
 ## Summary  
 TBD  
   
+
+***
+  
 # CHAPTER - 2 Kubeflow Architecture and Best Practices  
 本章将介绍kubeflow的最佳实践，包括kubeflow在特定平台上的安装，在KFServing上部署模型。以此来更好的理解整个系统。  
 ## Kubeflow Architecture Overview  
@@ -312,3 +315,13 @@ Kubeflow是由服务网格中多个独立的组件构成的，提供全面的机
 ### Kubeflow and Kubernetes  
 第一章中，我们了解到kubeflow架构如何解决在机器学习平台层面不使用kubernetes API来解决问题。kubeflow架构和组件在kubernetes之上与管理交互的Istio一起协同工作去操作kubeflow系统。  
 开源kubeflow项目中会附带一些安装脚本，将用于在特定云厂商环境上创建一套新的Kubernetes集群。其他的场景下，安装脚本仅仅将Kubeflow部署于已有的Kubernetes集群上。一些场景下，Kubeflow 允许kubernetes资源的动态分配（GCP、GPU Pools）。大多数On-premise环境上，Kubernetes的worker数量会是固定的非动态的。  
+kubeflow会利用底层的kuberentesAPI 完成容器的编排功能。kubeflow专注于机器学习任务的操作，而kubernetes将着眼于安全、可扩展性、高可靠性等机器学习不关注的任务上。  
+### Ways to Run a Job on Kubeflow  
+有三种运行机器学习Job的方法：  
+**CLI**  
+> 通过kubectl，可以运行包含Python脚本的容器，其中的脚本可以写回metadata数据到kubeflow系统  
+**Pipelines**  
+> 通过kubeflow Pipelines，可以在文件中或UI构建操作流程的DAG有向无环图，去调度编排在kubeflow上的Jobs  
+**Notebooks**  
+> 通过notebooks组件，可以创建一个notebook服务器用来运行notebooks。在同一个notebook服务器上，可以同时运行不同code的notebook。  
+### Machine Learning Metadata Service  
