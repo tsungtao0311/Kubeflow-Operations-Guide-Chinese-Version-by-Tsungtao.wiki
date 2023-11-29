@@ -339,3 +339,6 @@ artifacts指的是pipeline packages、view试图、large-scale Metrics（时间�
 ### Istio Operations in Kubeflow  
 Istio是kubeflow的基础功能的一部分，实现服务到服务之间的交互安全，采用了高级别的认证授权机制。  
 同时kubeflow也在policy layer规则策略层采用Istio，用于支持quotas配额和访问控制。Istio也为automatic logs、metrics、和网络流量跟踪，提供ingress和egress。  
+从图2-2中可以看到，用户的request是如何与不同的安全和Istio组件交互的，以及用户与Kubeflow服务的交互流程。（1）用户的request首先被认证Proxy截获，同时与鉴权系统交互（比如Auth Provider，IAM On AWS，或Active Directory和LDAP on-premise等），一旦用户完成认证（2），user request将发往Istio Gateway。如果user request没有携带Json Web Token（JWT），将会被重定向到Open ID Connect （OIDC） provider 帮助添加JWT到请求。  
+重定向可能发生在多个地方。一种方式，JWT可以在到达Istio Gateway之前添加，这种Case前提是Kubeflow采用了类似Identity-Aware Proxy（IAP）。在IAP中，user request会经过Goole Cloud Load Balancer（GCLB），GCLB将从定向该request使用户可以登录。Cookie将缓存在Client端，并附加给之后的子request中。之后的子请求都将被GCLB自动添加JWT。  
+另一种Kubeflow架构（with Dex），IStio被配置为重定向不带JWT的request，发往类似Dex的鉴权服务。
