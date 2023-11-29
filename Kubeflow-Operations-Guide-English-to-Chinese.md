@@ -384,3 +384,6 @@ dashboard允许通过UI的方式访问kubeflow的各种工具。kubectl通过命
 kubectl的认证授权通过kuberenetes API 实现的。browser访问的授权一般通过代理（Istio Gateway,Google Cloud IAP）获取JWT token，并注入到HTTP header中。  
 ### Multiuser Authorization Flow  
 kubeflow 1.0，Web应用的授权依旧采用kubernetes RBAC。  
+kubeflow使用SubjectAccessReview API 去请求Kubernetes RBAC授权，从而检查User是否有权限执行某些操作而不用考虑当前使用的授权模式。一旦检查通过，请求将通过Web应用凭证来创建。  
+其他的Web应用授权可以通过Kubernetes impersonation,使用impersonation Header的方法。这种Case下，检查将通过在impersonated identity上的kubernetes API完成。这种方法仅使用一个request,它将通过所有的Kubernetes授权，因为一部分检查并不适用SubjectAccessReview API 方法。  
+### Kubeflow Profiles  
