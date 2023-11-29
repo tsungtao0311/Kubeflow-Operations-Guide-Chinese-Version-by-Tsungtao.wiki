@@ -361,3 +361,17 @@ kubeflow使用IStio的特定场景：
 如果出去安全考虑，需要绝对的隔离机制，我们需要在独立的namespace中部署独立的kubeflow。为了便于实现多租户场景，Users将使用他们自己的namespace，并在此namespace下部署Pods、SVC、deployments和Jobs等。Control plane 安全机制将在namespace级别提供支持。  
 Multitenancy允许我们在同一套集群上共享资源，同时允许多用户通过合理的调度来访问集群。相比独自占用计算资源的场景来说，多租户资源的机制会有一定的额外性能管理开销。下面来看一下多租户的优点：  
 ### Multitenancy and Isolation   
+multitenancy的其他属性：  
+> * 隔离用户的存储和workload  
+> * LB负载均衡  
+> * 用户共享单一的机器资源  
+建立共享的kubernetes集群的好处：  
+> * 资源调度  
+> * 与Kerberos和Active Directory的安全集成  
+> * 支持GPU  
+> * 更有效的使用昂贵资源   
+> * node-level用户访问权限，使Jobs有更高的执行权限  
+### Multiuser Architecture  
+kubeflow由许多web应用构成，比如kubeflow dashboard、Jupyter Notebook、Pipeline UI等，同时也有多个API（pipeline和Katib API），用户可以在本地机器上远程访问。为了提供安全，多用户部署，必须先要解决两个问题：  
+> * 我们必须检验用户身份  
+> * 必须基于授权级别限制用户访问kubeflow和服务。  
