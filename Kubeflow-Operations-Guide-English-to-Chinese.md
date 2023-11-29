@@ -375,3 +375,9 @@ multitenancy的其他属性：
 kubeflow由许多web应用构成，比如kubeflow dashboard、Jupyter Notebook、Pipeline UI等，同时也有多个API（pipeline和Katib API），用户可以在本地机器上远程访问。为了提供安全，多用户部署，必须先要解决两个问题：  
 > * 我们必须检验用户身份  
 > * 必须基于授权级别限制用户访问kubeflow和服务。  
+同时，多用户架构的目标是，让用户使用相同的身份和RBAC可以访问Web应用的同时，也可以通过kubectl 访问API等。  
+Kubeflow采用的插件架构来解决认证授权的问题，让系统集成其他solution更加方便。  
+kubeflow集群有两个用户访问路线：  
+> * kubeflow核心Dashboard  
+> * kubectl CLI   
+dashboard允许通过UI的方式访问kubeflow的各种工具。
