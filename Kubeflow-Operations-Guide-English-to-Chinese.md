@@ -344,3 +344,7 @@ Istio是kubeflow的基础功能的一部分，实现服务到服务之间的交�
 另一种Kubeflow架构（with Dex），IStio被配置为重定向不带JWT的request，发往类似Dex的鉴权服务。  
 Istio Gateway将JWT header token添加进request中。需要注意的是，所有相关的user request经过service mesh的时候都需要携带这个JWT header token。  
 Istio Gateway填Jwt token到请求后，之后的request都要经过Istio RBAC的检查，用于验证在给定namespace下的访问权限等。如果RBAC是DENY,则该request会被返回error response。  
+如果RBAC的返回是allow,该请求之后会被发往对应的controller控制器，2-2图中，request被送往notebook controller控制器。  
+目标controller将通过Kubernetes的RBAC验证授权级别，之后在指定的namespace中创建资源。在2-2图中，notebook控制器会在Namespace中创建notebook POD。  
+user之后的其他相关操作都会经过以上的步骤。在kubeflow 1.0中，profiles控制器用来管理profiles的创建，之后会详细介绍。profiles控制器也对profile应用适当的Istio策略。  
+#### Istio and KFServing  
