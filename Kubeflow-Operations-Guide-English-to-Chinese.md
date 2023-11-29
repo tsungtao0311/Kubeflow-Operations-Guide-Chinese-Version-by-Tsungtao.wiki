@@ -380,4 +380,5 @@ Kubeflow采用的插件架构来解决认证授权的问题，让系统集成其
 kubeflow集群有两个用户访问路线：  
 > * kubeflow核心Dashboard  
 > * kubectl CLI   
-dashboard允许通过UI的方式访问kubeflow的各种工具。
+dashboard允许通过UI的方式访问kubeflow的各种工具。kubectl通过命令行的方式访问KubernetesAPI与kubeflow进行工作。  
+kubectl的认证授权通过kuberenetes API 实现的。
