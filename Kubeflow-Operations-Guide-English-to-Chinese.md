@@ -357,3 +357,7 @@ kubeflow使用IStio的特定场景：
 > * traffic的自动metrics,追踪traces，logs日志  
 在第8章，将进一步了解KFServing，以及scale out扩容推理服务。在这样的Case下，如服务通过统一的endpoint对外提供服务，后端的服务器需要扩展更多，那么service mesh就值得关注了。这组微服务需要被统一机制的安全保证，被监控，被链接访问。在这种场景下，Istio对我们来说就很重要了。  
 ### Kubeflow Multitenancy Architecture  
+这个多租户的概念可以这样理解，多用户可以共享使用同一套kubeflow，或者在同一套kubernetes集群上能够部署多套kubeflow。  
+如果出去安全考虑，需要绝对的隔离机制，我们需要在独立的namespace中部署独立的kubeflow。为了便于实现多租户场景，Users将使用他们自己的namespace，并在此namespace下部署Pods、SVC、deployments和Jobs等。Control plane 安全机制将在namespace级别提供支持。  
+Multitenancy允许我们在同一套集群上共享资源，同时允许多用户通过合理的调度来访问集群。相比独自占用计算资源的场景来说，多租户资源的机制会有一定的额外性能管理开销。下面来看一下多租户的优点：  
+### Multitenancy and Isolation   
