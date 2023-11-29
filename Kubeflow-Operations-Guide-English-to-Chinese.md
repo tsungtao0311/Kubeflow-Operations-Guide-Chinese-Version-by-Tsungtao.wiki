@@ -381,4 +381,6 @@ kubeflow集群有两个用户访问路线：
 > * kubeflow核心Dashboard  
 > * kubectl CLI   
 dashboard允许通过UI的方式访问kubeflow的各种工具。kubectl通过命令行的方式访问KubernetesAPI与kubeflow进行工作。  
-kubectl的认证授权通过kuberenetes API 实现的。
+kubectl的认证授权通过kuberenetes API 实现的。browser访问的授权一般通过代理（Istio Gateway,Google Cloud IAP）获取JWT token，并注入到HTTP header中。  
+### Multiuser Authorization Flow  
+kubeflow 1.0，Web应用的授权依旧采用kubernetes RBAC。  
