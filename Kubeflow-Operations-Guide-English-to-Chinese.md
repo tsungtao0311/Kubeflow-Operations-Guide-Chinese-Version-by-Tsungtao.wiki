@@ -387,3 +387,5 @@ kubeflow 1.0，Web应用的授权依旧采用kubernetes RBAC。
 kubeflow使用SubjectAccessReview API 去请求Kubernetes RBAC授权，从而检查User是否有权限执行某些操作而不用考虑当前使用的授权模式。一旦检查通过，请求将通过Web应用凭证来创建。  
 其他的Web应用授权可以通过Kubernetes impersonation,使用impersonation Header的方法。这种Case下，检查将通过在impersonated identity上的kubernetes API完成。这种方法仅使用一个request,它将通过所有的Kubernetes授权，因为一部分检查并不适用SubjectAccessReview API 方法。  
 ### Kubeflow Profiles  
+kubeflow中的multitenancy是基于用户namespace实现的，使用kubernetes RBAC策略进行访问权限管理。Profiles管理用户以及他们访问特定资源的权限，Binding管理着哪些用户可以修改namespace。  
+kubeflow profile自定义资源为用户控制所有的策略、Roles、和bindings，并保持一致性。有些时候，你希望管理Kubernetes以外的资源或策略，kubeflow则提供了插件接口来满足该需求。一个kubeflow的profile拥有一个同名的kubernetes namespace，及其与其关联的kubernetes资源。  
