@@ -348,3 +348,12 @@ Istio Gateway填Jwt token到请求后，之后的request都要经过Istio RBAC�
 目标controller将通过Kubernetes的RBAC验证授权级别，之后在指定的namespace中创建资源。在2-2图中，notebook控制器会在Namespace中创建notebook POD。  
 user之后的其他相关操作都会经过以上的步骤。在kubeflow 1.0中，profiles控制器用来管理profiles的创建，之后会详细介绍。profiles控制器也对profile应用适当的Istio策略。  
 #### Istio and KFServing  
+第一章中介绍了KFServing，它也使用Istio作为管理模型的基础组建。  
+下图介绍KFServing和IStio  
+![image](https://github.com/tsungtao0311/Kubeflow-Operations-Guide-Chinese-Version-by-Tsungtao/assets/60370988/f369e244-d8b4-463d-b6ab-0b61333b7b36)
+  
+kubeflow使用IStio的特定场景：  
+> * 通过认证和授权实现Kubeflow中服务与服务交互的安全功能  
+> * traffic的自动metrics,追踪traces，logs日志  
+在第8章，将进一步了解KFServing，以及scale out扩容推理服务。在这样的Case下，如服务通过统一的endpoint对外提供服务，后端的服务器需要扩展更多，那么service mesh就值得关注了。这组微服务需要被统一机制的安全保证，被监控，被链接访问。在这种场景下，Istio对我们来说就很重要了。  
+### Kubeflow Multitenancy Architecture  
